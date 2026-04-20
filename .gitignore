@@ -1,0 +1,17 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Data
+data/
+
+# OS generated files
+.DS_Store
+
+# Virtual environments
+venv/
+.env/
+
+# Plots
+*.png
